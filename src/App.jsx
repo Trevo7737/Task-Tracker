@@ -9,7 +9,7 @@ function App() {
 
   return (
     <div className=" bg-background">
-      <div className="container m-auto min-h-screen bg-background  border-e border-e-outline border-l border-l-outline ">
+      <div className="container m-auto min-h-screen bg-background  border-e border-e-outline border-l border-l-outline  ">
         <div className="w-full flex justify-center items-center bg-surface border-b-2 border-b-outline-variant">
           <Navbar onMenuClick={() => setMobileMenuOpen((v) => !v)} />
         </div>
@@ -43,7 +43,7 @@ function App() {
             </div>
           </div>
 
-          <div className="w-full min-w-0 ">
+          <div className="w-full min-w-0  ">
             <Hero />
           </div>
         </div>

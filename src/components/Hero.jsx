@@ -5,7 +5,7 @@ import Task from "./Task";
 const Hero = () => {
 
 
-  
+
   // tasks: our list of task objects. Each task has an id, text, and completed flag.
   const [tasks, setTasks] = useState([]);
   // inputValue: controlled value of the text input.
@@ -91,7 +91,7 @@ const Hero = () => {
   return (
     <main className="min-h-[85vh] w-full  ">
       {/* layout-off-hero */}
-      <div className="w-full h-full   p-4 sm:p-6 md:p-10 lg:p-[64px]  flex flex-col  gap-2.5  overflow-hidden  ">
+      <div className="w-full h-full   p-4 sm:p-6 md:p-10 lg:p-12.5  flex flex-col  gap-2.5  ">
         <div className="header flex  flex-col gap-3 ">
           <span className="text-sm sm:text-lg uppercase text-secondary-container ">
             architecture Learning hub
@@ -126,7 +126,7 @@ const Hero = () => {
         </form>
 
         {/* container-task */}
-        <div className="w-full h-auto flex gap-3 flex-col  mt-5 overflow-y-auto">
+        <div className="customize w-full flex gap-3 flex-col  mt-5 px-3 overflow-y-auto max-h-96 *:shrink-0 ">
           {tasks.length === 0 ? (
             <p className="text-on-surface-variant text-sm font-body text-center py-6">
               No tasks yet. Add one above.
